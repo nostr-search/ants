@@ -26,7 +26,7 @@ import QueryTranslation from '@/components/QueryTranslation';
 import SearchResultsList from '@/components/SearchResultsList';
 import { isSlashCommand, buildCli } from '@/lib/utils/searchViewUtils';
 import { SEARCH_FILTER_THRESHOLD } from '@/lib/constants';
-import NamecoinResolutionIndicator from '@/components/NamecoinResolutionIndicator';
+import NamecoinSearchHeader from '@/components/NamecoinSearchHeader';
 import { useClearTrigger } from '@/lib/ClearTrigger';
 import { PlaceholderStyles } from './Placeholder';
 
@@ -292,7 +292,7 @@ export default function SearchView({ initialQuery = '', manageUrl = true, onUrlU
         />
       </div>
       
-      <NamecoinResolutionIndicator query={query} />
+      <NamecoinSearchHeader query={query} />
 
       <QueryTranslation 
         query={query} 
